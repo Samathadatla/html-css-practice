@@ -1,0 +1,12 @@
+body{
+    height: 300vh;
+}
+.page{
+    background-color: black;
+    height: 300vh;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}

@@ -1,0 +1,38 @@
+
+    .one,.t,.h{
+        background-color:rgb(8, 113, 8);
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        border:none;
+        color: white;
+        font-weight: 600;
+        margin: 10px;
+        cursor: pointer;
+        transition:padding-top  0.11s,padding-bottom 0.11s, padding-left 0.11s,padding-right 0.11s;
+    }
+    
+    .one:hover{
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 40px;
+        padding-right: 40px;
+        margin: 5px;
+    }
+    .t:hover{
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 40px;
+        padding-right: 40px;
+        margin: 5px;
+    }
+    .h:hover{
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 40px;
+        padding-right: 40px;
+        margin: 5px;
+    }
+        
+    

@@ -1,0 +1,21 @@
+body{
+    height: 300vh;
+}
+
+.fixed1{
+    background-color: black;
+    color: white;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.side-bar{
+    background-color: green;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    width: 100px;
+}

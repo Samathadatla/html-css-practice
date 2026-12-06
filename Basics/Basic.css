@@ -1,0 +1,42 @@
+a{
+    color:rgb(0,113,133) ;
+    font-weight: 500;
+    transition: color 0.15s;
+}
+
+a:hover{
+    color: rgb(177, 20, 20);
+}
+.p2{
+color: rgba(0,118,0,0.88);
+font-weight: bold;
+}
+.add{
+    background-color:rgba(255,216,20,0.8) ;
+    border-radius: 20px;
+    border: none;
+    height: 35px;
+    width: 120px;
+    margin-right: 10px;
+    font-weight: 500;
+    font-size:16px;
+    transition: background-color 0.15s;
+}
+.add:active{
+    background-color: rgb(235, 235, 98);
+}
+
+.buy{
+    background-color:rgba(255,164,28,0.8);
+    border-radius: 20px;
+    border: none;
+    height: 35px;
+    width: 120px;
+    font-weight: 500;
+    font-size:16px;
+    transition: background-color 0.15s;
+}
+.buy:active{
+    background-color:rgba(231, 173, 86, 0.8) ;
+}
+

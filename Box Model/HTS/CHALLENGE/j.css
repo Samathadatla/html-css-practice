@@ -1,0 +1,15 @@
+
+    button{
+        background-color: rgb(16, 157, 16);
+        color:white;
+        padding-top: 7px;
+        padding-bottom: 7px;
+        padding-left: 14px;
+        padding-right: 14px;
+        border: none;
+        border-radius: 1px;
+        transition: box-shadow 0.15s;
+    }
+    button:active{
+        box-shadow: 5px 5px 10px rgb(80, 211, 80);
+    }
